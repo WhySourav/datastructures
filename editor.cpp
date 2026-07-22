@@ -32,9 +32,6 @@ class editor{
         }
 
 };
-int newnumber(){
-
-}
 
 
 
