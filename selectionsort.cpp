@@ -1,3 +1,7 @@
+// practicing and learning about selection sort i know this isnt the best practice but i'll just learn it first and then make it better later on when ill come back t this;
+
+
+
 #include <iostream>
 
 
